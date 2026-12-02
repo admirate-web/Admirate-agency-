@@ -73,9 +73,9 @@ export const ld = (data: unknown) =>
  * Anyone changing the floor or ceiling of the INR card should change this line.
  *
  * It had drifted: the floor read ₹18,000 when the card's cheapest plan, Website
- * Care, was ₹14,000 a month. Re-checked against the live card on 2026-11-17.
+ * Care, is ₹10,000 a month (migration 0009).
  */
-const PRICE_RANGE = "₹14000-₹359000";
+const PRICE_RANGE = "₹10000-₹359000";
 
 export const organizationSchema = {
   "@context": "https://schema.org",

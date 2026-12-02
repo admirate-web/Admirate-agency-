@@ -43,8 +43,8 @@ const payload = (overrides = {}) => ({
     { plan_id: "w-growth", currency_code: "INR", amount: 215000 },
     { plan_id: "w-launch", currency_code: "INR", amount: 138000 },
     { plan_id: "w-ent", currency_code: "INR", amount: 359000 },
-    { plan_id: "c-grow", currency_code: "INR", amount: 50000 },
-    { plan_id: "c-care", currency_code: "INR", amount: 14000 },
+    { plan_id: "c-grow", currency_code: "INR", amount: 20000 },
+    { plan_id: "c-care", currency_code: "INR", amount: 10000 },
     { plan_id: "r-launch", currency_code: "INR", amount: 102000 },
     { plan_id: "r-scale", currency_code: "INR", amount: 246000 },
     { plan_id: "c-care", currency_code: "AED", amount: 600 },
@@ -57,7 +57,7 @@ test("quotes the cheapest rupee plan in each family, grouped in lakhs, with GST"
   assert.equal(typeof homePrices, "function", "homePrices is missing");
   assert.deepEqual(homePrices(payload()), {
     website: "₹1,38,000",
-    care: "₹14,000",
+    care: "₹10,000",
     retainer: "₹1,02,000",
     tax: "plus 18% GST",
   });
